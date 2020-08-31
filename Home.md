@@ -1,3 +1,5 @@
-[](https://www.google.com/url?sa=i&url=https%3A%2F%2Fhromada-hory.org.ua%2Fplast%2F&psig=AOvVaw1n2Xq3e_qP74hh6h82jPIp&ust=1598948424178000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCNDwup-BxesCFQAAAAAdAAAAABAN)
+![Plast](https://drive.google.com/file/d/1VaVgx8Pf-QCQ_FAcy7w4dZV-6P3f-Up5/view?usp=sharing)
+***
+
 Welcome to the EPlast wiki!
 EPlast is a project to provide a web-based multi-user system solution for digitizing and automate the Plast organization. The system makes it easy to access Plast's internal data, such as events, reports and documents, etc. Information and location of their affiliates and clubs throughout Ukraine. Any interested person can join this system or become a full member of the Plast.
