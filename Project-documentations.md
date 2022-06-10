@@ -3,4 +3,3 @@
 * [SonarCloud](https://drive.google.com/file/d/1nrrS3G_6LvWbd11WUOjJEkQLmrcwul2K/view?usp=sharing)
 * [User Secrets](https://drive.google.com/drive/folders/1R61kzy1hPwh8uProoXhCbDRU9tRBvrII)
 * [How to use secrets and clear commit history](https://drive.google.com/drive/folders/1R61kzy1hPwh8uProoXhCbDRU9tRBvrII)
-* [DevOps](https://drive.google.com/drive/folders/1g6PMC0a4a1zM8WuQQQyHA59qBANXlpQJ?usp=sharing)
